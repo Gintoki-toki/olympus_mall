@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Store, ArrowLeft } from "lucide-react";
-import LoginView from "../../views/acceso/LoginView";
+import LoginView from "../../../views/acceso/LoginView";
 
 export default function PaginaLogin() {
   return (

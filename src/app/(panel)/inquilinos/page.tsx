@@ -1,3 +1,5 @@
+import InquilinosView from "../../../views/panel/InquilinosView";
+
 export default function Page() {
-  return <h1>Inquilinos</h1>;
+  return <InquilinosView />;
 }

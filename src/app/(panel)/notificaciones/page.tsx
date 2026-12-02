@@ -1,3 +1,5 @@
+import NotificacionesView from "../../../views/panel/NotificacionesView";
+
 export default function Page() {
-  return <h1>Notificaciones</h1>;
+  return <NotificacionesView />;
 }

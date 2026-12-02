@@ -1,3 +1,5 @@
+import PerfilView from "../../../views/panel/PerfilView";
+
 export default function Page() {
-  return <h1>Perfil</h1>;
+  return <PerfilView />;
 }

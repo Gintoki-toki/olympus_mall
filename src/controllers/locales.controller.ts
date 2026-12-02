@@ -15,10 +15,10 @@ export async function listarLocales(): Promise<LocalConZona[]> {
   return (data as LocalConZona[]) ?? [];
 }
 
-export async function listarZonasParaSeleccion(): Promise<Zona[]> {
+export async function listarZonasParaSeleccion() {
   const { data, error } = await getDb().from("zonas").select("id, nombre");
   if (error) throw new Error(error.message);
-  return data ?? [];
+  return (data ?? []) as { id: string; nombre: string }[];
 }
 
 export type DatosLocal = {

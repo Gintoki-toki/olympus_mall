@@ -1,3 +1,5 @@
+import BitacoraView from "../../../views/panel/BitacoraView";
+
 export default function Page() {
-  return <h1>Bitacora</h1>;
+  return <BitacoraView />;
 }

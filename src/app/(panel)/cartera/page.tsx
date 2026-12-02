@@ -1,3 +1,5 @@
+import CarteraView from "../../../views/panel/CarteraView";
+
 export default function Page() {
-  return <h1>Cartera en mora</h1>;
+  return <CarteraView />;
 }

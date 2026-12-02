@@ -1,3 +1,5 @@
+import InicioView from "../../../views/panel/InicioView";
+
 export default function Page() {
-  return <h1>Inicio</h1>;
+  return <InicioView />;
 }

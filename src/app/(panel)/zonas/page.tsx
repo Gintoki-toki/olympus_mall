@@ -1,3 +1,5 @@
+import ZonasView from "../../../views/panel/ZonasView";
+
 export default function Page() {
-  return <h1>Zonas de exhibicion</h1>;
+  return <ZonasView />;
 }

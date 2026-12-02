@@ -1,3 +1,5 @@
+import ContratosView from "../../../views/panel/ContratosView";
+
 export default function Page() {
-  return <h1>Contratos</h1>;
+  return <ContratosView />;
 }

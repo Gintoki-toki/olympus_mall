@@ -1,3 +1,5 @@
+import ProductosView from "../../../views/panel/ProductosView";
+
 export default function Page() {
-  return <h1>Productos</h1>;
+  return <ProductosView />;
 }

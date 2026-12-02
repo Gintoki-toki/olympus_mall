@@ -1,3 +1,5 @@
+import LocalesView from "../../../views/panel/LocalesView";
+
 export default function Page() {
-  return <h1>Locales</h1>;
+  return <LocalesView />;
 }

@@ -1,3 +1,5 @@
+import TiendasView from "../../../views/panel/TiendasView";
+
 export default function Page() {
-  return <h1>Tiendas</h1>;
+  return <TiendasView />;
 }

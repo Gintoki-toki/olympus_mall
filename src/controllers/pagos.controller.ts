@@ -37,7 +37,7 @@ export async function listarContratosParaSeleccion() {
     .from("contratos")
     .select("id, inquilinos(nombre), locales(codigo)");
   if (error) throw new Error(error.message);
-  return (data as { id: string; inquilinos: { nombre: string } | null; locales: { codigo: string } | null }[]) ?? [];
+  return ((data ?? []) as unknown as { id: string; inquilinos: { nombre: string } | null; locales: { codigo: string } | null }[]);
 }
 
 export type DatosPago = {
