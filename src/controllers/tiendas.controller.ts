@@ -1,0 +1,2 @@
+// Controlador: tiendas
+export {};

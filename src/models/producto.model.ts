@@ -1,0 +1,2 @@
+// Modelo: producto
+export {};

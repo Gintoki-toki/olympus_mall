@@ -1,0 +1,2 @@
+// Modelo: local
+export {};

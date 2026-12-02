@@ -1,0 +1,2 @@
+// Controlador: locales
+export {};

@@ -1,0 +1,2 @@
+// Modelo: contrato
+export {};

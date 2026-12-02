@@ -1,0 +1,2 @@
+// Controlador: notificaciones
+export {};

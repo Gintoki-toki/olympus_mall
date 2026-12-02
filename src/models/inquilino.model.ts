@@ -1,0 +1,2 @@
+// Modelo: inquilino
+export {};

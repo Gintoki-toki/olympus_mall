@@ -1,0 +1,2 @@
+// Controlador: inquilinos
+export {};
